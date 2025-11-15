@@ -24,5 +24,7 @@ public class Main {
         person.setNumber("837892342");
 
         System.out.println(person.getName());
+        System.out.println(person.getAddress());
+
     }
 }
